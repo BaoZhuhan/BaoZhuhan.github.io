@@ -7,7 +7,7 @@
   "sidebar": {
     "role": "Visiting Scholar",
     "affiliation": "Duke-NUS Medical School",
-    "avatar": "assets/images/avatar.jpg",
+    "avatar": "assets/images/avatar-hedgehog.webp",
     "links": [
       {
         "label": "Scholar",
@@ -15,14 +15,14 @@
         "icon": "scholar"
       },
       {
-        "label": "CV",
-        "url": "ZhuhanBao_CV_English.pdf",
-        "icon": "cv"
-      },
-      {
         "label": "GitHub",
         "url": "https://github.com/BaoZhuhan",
         "icon": "github"
+      },
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Zhuhan",
+        "icon": "huggingface"
       },
       {
         "label": "LinkedIn",
@@ -37,21 +37,18 @@
     ]
   },
   "about": [
-    "I am a final-year undergraduate in Software Engineering at Hangzhou City University and a Visiting Scholar at Duke-NUS Medical School, Singapore, working with [Prof. Nan Liu](https://www.duke-nus.edu.sg/directory/detail/liu-nan).",
-    "I am also interested in computer-use agents and LLM evaluation frameworks, and am part of the startup [Touchstone AI](https://touchstoneai.org/)."
+    "I am a final-year software engineering student at [Hangzhou City University](https://english.hzcu.edu.cn/), where [Zhaoyan Ming](http://person.hzcu.edu.cn/details?teacherId=8267) advises my undergraduate thesis. I am a visiting student at [Duke-NUS Medical School](https://www.duke-nus.edu.sg/), advised by [Prof. Nan Liu](https://www.duke-nus.edu.sg/directory/detail/liu-nan). I was previously a visiting student at [Duke University School of Medicine](https://medschool.duke.edu/), where I worked with [Prof. Chuan Hong](https://biostat.duke.edu/profile/chuan-hong). I am especially grateful for the guidance of [Rui Yang](https://scholar.google.com/citations?user=aCawmg0AAAAJ), formerly a senior research assistant at Duke-NUS and now a PhD student at [Cornell University](https://www.cornell.edu/).",
+    "I am also a research intern at [Touchstone AI](https://touchstoneai.org/), where I work directly with [Hui Shen](https://killthefullmoon.github.io/), the company’s founder and CEO."
   ],
-  "interests": {
-    "introduction": "My research interests lie in medical artificial intelligence, computer-use agents, and high-performance computing. I work on building data, evaluation frameworks, and efficient systems for AI.",
-    "themes": [
-      "**Medical AI.** Clinical dialogue simulation, synthetic healthcare data, and multimodal diagnostic reasoning evaluation.",
-      "**Agents and efficient systems.** Cross-platform computer-use benchmarks, GPU inference optimization, and high-performance computing."
-    ]
-  },
+  "interests": [
+    "My research focuses on AI for medicine and healthcare, especially how agents can support clinical documentation, interaction, and simulation. I specialize in building generative pipelines for clinical data and scenarios, with interests in ambient digital scribing (ADS) and virtual patients.",
+    "Outside my academic work, I explore machine learning systems and computer-use agents, both on my own and in industry. I am especially interested in building benchmarks around real tasks and making model inference more efficient."
+  ],
   "industryExperience": [
     {
       "visibility": "public",
       "org": "TouchStone AI Lab",
-      "logo": "assets/images/touchstone_icon.png",
+      "logo": "assets/images/experience/touchstone-outline.svg",
       "date": "Jun 2026 – Present",
       "orgUrl": "https://touchstoneai.org/"
     }
@@ -60,14 +57,16 @@
     {
       "visibility": "public",
       "org": "Duke-NUS Medical School",
-      "logo": "assets/images/dukenus_badges.png",
-      "date": "Sep 2026 – Present"
+      "logo": "assets/images/experience/nus-outline.svg",
+      "date": "Sep 2026 – Present",
+      "orgUrl": "https://www.duke-nus.edu.sg/"
     },
     {
       "visibility": "public",
       "org": "Duke University",
-      "logo": "assets/images/duke_logo.png",
-      "date": "Jul 2025 – Sep 2026"
+      "logo": "assets/images/experience/duke-d-outline.svg",
+      "date": "Jul 2025 – Sep 2026",
+      "orgUrl": "https://www.duke.edu/"
     }
   ],
   "publications": [
@@ -91,10 +90,45 @@
         {
           "kind": "dataset",
           "label": "Dataset",
-          "url": "https://huggingface.co/datasets/Hengyuhan/SIMAX"
+          "url": "https://huggingface.co/datasets/Nomothetic/SIMAX"
         }
       ],
-      "image": "assets/images/simax-figure-1.png"
+      "image": "assets/images/publications/simax-moss.webp"
+    },
+    {
+      "visibility": "public",
+      "id": "osmini",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "authors": "[Hui Shen](https://killthefullmoon.github.io/)^*†^, [Yunta Hsieh](https://scholar.google.com/citations?user=X45ixKAAAAAJ)^*^, [Jianing Ma](https://openreview.net/profile?id=%7EJianing_Ma1)^*^, [Zhuoran Yin](https://www.linkedin.com/in/zhuorany/)^*^, **Zhuhan Bao**^*^, Ziyuan Liu^*^, Qi Han^*^, Xiuqi Xu^*^, et al., [Ngai Wong](https://scholar.google.com/citations?user=PM_uMYIAAAAJ)^†^",
+      "venue": "NeurIPS 2026 Evaluations and Datasets Track",
+      "links": [
+        {
+          "kind": "arxiv",
+          "label": "arXiv:2611.34232",
+          "url": "https://arxiv.org/abs/2611.34232"
+        },
+        {
+          "kind": "website",
+          "label": "Project website",
+          "url": "https://os-copilot.github.io/OS-Omni-Home/"
+        },
+        {
+          "kind": "code",
+          "label": "Code",
+          "url": "https://github.com/OS-Copilot/OS-Omni"
+        },
+        {
+          "kind": "huggingface",
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/papers/2611.34232"
+        },
+        {
+          "kind": "dataset",
+          "label": "VM images",
+          "url": "https://huggingface.co/datasets/Cloudriver/OS-Omni-v1-VM"
+        }
+      ],
+      "image": "assets/images/publications/os-omni-moss.webp"
     },
     {
       "visibility": "public",
@@ -114,10 +148,14 @@
           "url": "https://github.com/ruiyang-medinfo/ClinMM"
         }
       ],
-      "image": "assets/images/clinmm-figure-1.png"
+      "image": "assets/images/publications/clinmm-moss.webp"
     }
   ],
   "news": [
+    {
+      "date": "Nov 2026",
+      "text": "[OS-Omni](https://arxiv.org/abs/2611.34232) is now available on arXiv. NeurIPS 2026 Evaluations and Datasets Track."
+    },
     {
       "date": "Sep 2026",
       "text": "Visiting Scholar at Duke-NUS Medical School, Singapore, advised by Prof. Nan Liu."
@@ -139,17 +177,18 @@
       "publications": "论文"
     },
     "about": [
-      "我叫鲍竹涵，目前是浙大城市学院软件工程专业本科生，并在新加坡杜克-国大医学院（Duke-NUS）担任访问学者，师从 [Nan Liu 教授](https://www.duke-nus.edu.sg/directory/detail/liu-nan)。",
-      "我同时对计算机使用代理和大模型评测框架感兴趣，也是初创企业 [Touchstone AI](https://touchstoneai.org/) 的一员。"
+      "我是[浙大城市学院](https://www.hzcu.edu.cn/)软件工程专业的大四学生，毕业论文由[明朝燕老师](http://person.hzcu.edu.cn/details?teacherId=8267)指导。 目前，我在[新加坡杜克-国大医学院](https://www.duke-nus.edu.sg/)担任访问学生，师从[Nan Liu 教授](https://www.duke-nus.edu.sg/directory/detail/liu-nan)。 我也曾在[杜克大学医学院](https://medschool.duke.edu/)访学，师从[Chuan Hong 教授](https://biostat.duke.edu/profile/chuan-hong)。 特别感谢[Rui Yang](https://scholar.google.com/citations?user=aCawmg0AAAAJ)的悉心指导。他曾在杜克-国大医学院担任高级研究助理，目前在[康奈尔大学](https://www.cornell.edu/)攻读博士学位。",
+      "我也在[Touchstone AI](https://touchstoneai.org/)做科研实习，由公司创始人兼 CEO [Hui Shen](https://killthefullmoon.github.io/)直接指导。"
     ],
-    "interests": {
-      "introduction": "我的研究兴趣包括医疗人工智能、计算机使用代理和高性能计算，主要围绕 AI 数据、评测框架与高效系统开展工作。",
-      "themes": [
-        "**医疗人工智能。** 临床对话模拟、合成医疗数据，以及多模态诊断推理评测。",
-        "**智能体与高效系统。** 跨平台计算机使用基准、GPU 推理优化与高性能计算。"
-      ]
-    },
+    "interests": [
+      "我主要关注医学与医疗健康中的人工智能，尤其是智能体如何支持临床记录、交互和模拟。我擅长构建面向临床数据与场景的生成式流程，重点关注环境式临床记录（ADS）和虚拟患者。",
+      "在课余和工业界的工作中，我也关注机器学习系统和计算机使用智能体，尤其是如何构建贴近真实任务的评测基准，以及如何提高推理效率。"
+    ],
     "news": [
+      {
+        "date": "Nov 2026",
+        "text": "[OS-Omni](https://arxiv.org/abs/2611.34232) 已在 arXiv 发布，收录于 NeurIPS 2026 Evaluations and Datasets Track。"
+      },
       {
         "date": "Sep 2026",
         "text": "访问学者于 Duke-NUS Medical School 开展研究，导师为 Prof. Nan Liu。"
@@ -159,9 +198,10 @@
         "text": "以访问学生身份加入 Duke University，在 Prof. Chuan Hong 指导下开展研究。"
       }
     ],
-    "footer": "由 <a href=\"https://fr.wikipedia.org/wiki/For%C3%AAt_de_Rambouillet\">朗布依埃森林</a> 构建。",
+    "footer": "由 [朗布依埃森林](https://fr.wikipedia.org/wiki/For%C3%AAt_de_Rambouillet) 构建。",
     "publicationVenues": [
       "审稿中",
+      "NeurIPS 2026 Evaluations and Datasets Track",
       "审稿中"
     ]
   }
