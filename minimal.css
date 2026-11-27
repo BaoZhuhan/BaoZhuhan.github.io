@@ -65,6 +65,7 @@ strong { font-weight: 700; }
 h3 { font-size: 16px; line-height: 1.4; margin: 0 0 var(--space-xs); }
 .authors { font-size: 13px; line-height: 1.6; margin-bottom: var(--space-xs); }
 .venue { font-size: 13px; font-style: italic; margin-bottom: var(--space-sm); }
+.conference { background: var(--accent); color: #fff; padding: 1px 5px; white-space: nowrap; }
 .paper-links { display: flex; flex-wrap: wrap; gap: var(--space-md); }
 .paper-links a { font: 12px/1.5 var(--font-sans); text-decoration: underline; }
 footer { font-size: 11px; line-height: 1.7; color: var(--text-muted); margin-top: var(--space-2xl); }

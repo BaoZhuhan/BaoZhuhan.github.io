@@ -1,4 +1,4 @@
-import { escapeHtml, markup } from './markup.js';
+import { conferenceMarkup, escapeHtml, markup } from './markup.js';
 const notice = document.querySelector('#language-notice');
 const copy = document.querySelector('#language-notice-copy');
 const action = document.querySelector('#language-action');
@@ -18,7 +18,7 @@ if (likelyChina) {
             ...zh.about.map((text, i) => [`about.${i}`, markup(text)]),
             ...zh.interests.map((text, i) => [`interests.${i}`, markup(text)]),
             ...zh.news.map(({ date, text }, i) => [`news.${i}`, `<time>[${escapeHtml(date)}]</time> ${markup(text)}`]),
-            ...zh.publicationVenues.map((text, i) => [`publicationVenue.${i}`, markup(text)]),
+            ...zh.publicationVenues.map((text, i) => [`publicationVenue.${i}`, conferenceMarkup(text)]),
         ]);
         const pairs = [...document.querySelectorAll('[data-i18n]')].map((element) => ({
             element,

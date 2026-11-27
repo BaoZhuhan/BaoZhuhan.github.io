@@ -30,3 +30,6 @@ export function markup(value) {
     }
     return output + plain(value.slice(position));
 }
+export function conferenceMarkup(value) {
+    return markup(value).replace('NeurIPS 2026', '<span class="conference">NeurIPS 2026</span>');
+}
