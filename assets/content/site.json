@@ -47,10 +47,9 @@
   "industryExperience": [
     {
       "visibility": "public",
-      "org": "TouchStone AI Lab",
+      "org": "Touchstone AI",
       "logo": "assets/images/experience/touchstone-outline.svg",
-      "date": "Jun 2026 – Present",
-      "orgUrl": "https://touchstoneai.org/"
+      "date": "Jun 2026 – Present"
     }
   ],
   "academicExperience": [
@@ -58,15 +57,13 @@
       "visibility": "public",
       "org": "Duke-NUS Medical School",
       "logo": "assets/images/experience/nus-outline.svg",
-      "date": "Sep 2026 – Present",
-      "orgUrl": "https://www.duke-nus.edu.sg/"
+      "date": "Sep 2026 – Present"
     },
     {
       "visibility": "public",
       "org": "Duke University",
       "logo": "assets/images/experience/duke-d-outline.svg",
-      "date": "Jul 2025 – Sep 2026",
-      "orgUrl": "https://www.duke.edu/"
+      "date": "Jul 2025 – Sep 2026"
     }
   ],
   "publications": [
@@ -158,11 +155,11 @@
     },
     {
       "date": "Sep 2026",
-      "text": "Visiting Scholar at Duke-NUS Medical School, Singapore, advised by Prof. Nan Liu."
+      "text": "Visiting Student at [Duke-NUS Medical School](https://www.duke-nus.edu.sg/), Singapore, advised by Prof. Nan Liu."
     },
     {
       "date": "Jul 2025",
-      "text": "Visiting Student at Duke University, advised by Prof. Chuan Hong."
+      "text": "Visiting Student at [Duke University](https://www.duke.edu/), advised by Prof. Chuan Hong."
     }
   ],
   "zh": {
@@ -191,11 +188,11 @@
       },
       {
         "date": "Sep 2026",
-        "text": "访问学者于 Duke-NUS Medical School 开展研究，导师为 Prof. Nan Liu。"
+        "text": "以访问学生身份在[新加坡杜克-国大医学院](https://www.duke-nus.edu.sg/)开展研究，导师为 Nan Liu 教授。"
       },
       {
         "date": "Jul 2025",
-        "text": "以访问学生身份加入 Duke University，在 Prof. Chuan Hong 指导下开展研究。"
+        "text": "以访问学生身份加入[杜克大学](https://www.duke.edu/)，在 Chuan Hong 教授指导下开展研究。"
       }
     ],
     "footer": "由 [朗布依埃森林](https://fr.wikipedia.org/wiki/For%C3%AAt_de_Rambouillet) 构建。",
