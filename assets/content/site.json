@@ -5,7 +5,7 @@
     "email": "zhuhan.bao.ai@gmail.com"
   },
   "sidebar": {
-    "role": "Visiting Scholar",
+    "role": "Visiting Student",
     "affiliation": "Duke-NUS Medical School",
     "avatar": "assets/images/avatar-hedgehog.webp",
     "links": [
@@ -163,7 +163,7 @@
     }
   ],
   "zh": {
-    "role": "访问学者",
+    "role": "访问学生",
     "affiliation": "新加坡杜克-国大医学院",
     "headings": {
       "about": "关于",
